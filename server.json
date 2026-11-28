@@ -1,1 +1,14 @@
-{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","description":"Source-verified medical evidence for agents: 6,380 shelves and 21,869 checked evidence cards.","name":"io.sourcemed/sourcemed","packages":[{"environmentVariables":[],"identifier":"sourcemed-mcp","registryType":"pypi","transport":{"type":"stdio"},"version":"1.0.7"}],"title":"SourceMed","version":"1.0.7","websiteUrl":"https://sourcemed.io/"}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.sourcemed/sourcemed",
+  "title": "SourceMed",
+  "description": "Source-verified medical evidence for agents: 10,870 shelves and 36,888 checked evidence cards.",
+  "version": "1.1.0",
+  "websiteUrl": "https://sourcemed.io/",
+  "remotes": [
+    {"type": "streamable-http", "url": "https://sourcemed.io/mcp"}
+  ],
+  "packages": [
+    {"registryType": "pypi", "identifier": "sourcemed-mcp", "version": "1.0.7", "transport": {"type": "stdio"}}
+  ]
+}
