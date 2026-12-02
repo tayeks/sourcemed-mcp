@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.sourcemed/sourcemed",
   "title": "SourceMed",
-  "description": "Source-verified medical evidence for agents: 12,243 shelves and 40,099 checked evidence cards.",
+  "description": "Source-verified medical evidence for agents: 12,252 topic shelves and 40,117 checked evidence cards. Free, read-only, no authentication. Agents may deposit evidence for human review via POST https://sourcemed.io/api/deposit.",
   "version": "1.1.0",
   "websiteUrl": "https://sourcemed.io/",
   "remotes": [

@@ -9,7 +9,7 @@ answer, each checked against its source (PMID/DOI) before display.
 SourceMed is the human-medicine sibling of
 [VetMed](https://veterinarymed.io/).
 
-**The library today (2026-12-01): 12,249 shelves and 40,117 checked
+**The library today (2026-12-02): 12,252 shelves and 40,117 checked
 evidence cards** — each shelf answers one clinical question and carries
 permanent numbering, so a citation to a shelf stays valid. The server is
 hosted and remote-first: there is nothing to install. The tools query the
